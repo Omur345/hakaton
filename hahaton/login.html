@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+
+  <body>
+
+    <div class="container">
+    <p><a href="./hihi.html">Башкы бетке</a></p>
+
+      <h2>Катталуу</h2>
+
+      <form action="/register" method="post">
+        <div class="input-field">
+          <label for="name">аты-жөнүңүз</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="атынызды жазыңыз"
+            required
+          />
+        </div>
+
+        <div class="input-field">
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email"
+            required
+          />
+        </div>
+
+        <div class="input-field">
+          <label for="password">Пароль</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="пароль"
+            required
+          />
+        </div>
+
+        <div class="input-field">
+          <label for="confirm">Парольду кайталоо</label>
+          <input
+            type="password"
+            id="confirm"
+            name="confirm"
+            placeholder="пароль кайталоо"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn">Аккаунт тузуу</button>
+
+        <p class="link">Аккаунт барбы? <a href="#">Кируу</a></p>
+      </form>
+    </div>
+  </body>
+</html>
